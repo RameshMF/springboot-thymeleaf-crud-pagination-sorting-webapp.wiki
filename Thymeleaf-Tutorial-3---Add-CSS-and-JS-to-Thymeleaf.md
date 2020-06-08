@@ -1,0 +1,1 @@
+Thymeleaf Tutorial 3 - Add CSS and JS to Thymeleaf
