@@ -1,1 +1,0 @@
-Thymeleaf Tutorial 4 - Add Bootstrap CSS
