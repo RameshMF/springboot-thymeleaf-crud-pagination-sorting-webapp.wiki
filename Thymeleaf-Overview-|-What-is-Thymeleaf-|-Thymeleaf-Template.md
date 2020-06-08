@@ -1,4 +1,4 @@
-In this section of Thymeleaf tutorial series, we will see the quick overview of Thymeleaf template.
+In this quick tutorial, we'll take a look at overview of Thymeleaf.
 # What is Thymeleaf?
 Thymeleaf is a modern server-side Java template engine for both web and standalone environments, capable of processing HTML, XML, JavaScript, CSS, and even plain text.
 
