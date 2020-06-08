@@ -1,1 +1,0 @@
-Thymeleaf Tutorial - Create Hello World Application
